@@ -46,7 +46,7 @@ Temos aqui na segunda página uma breve explicação de o que é a marca e o que
 ![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-04.png?raw=true)
 
 
-Essa parte é de extrema importância. Aqui está os elementos que foram levados em consideração para a criação do logo. No caso do CEUB OS foi pego elementos do logo oficial do UniCEUB para que a universidade mãe do projeto fosse lembrada. Também foi utilizado a ideia do pinguim que é mascote do Linux (a base do sistema operacional). E por fim, a ideia de anjo representando ser algo bom e livre. 
+Essa parte é de extrema importância. Aqui está os elementos que foram levados em consideração para a criação do logo. No caso do CEUB OS foram pegos elementos do logo oficial do UniCEUB para que a universidade mãe do projeto fosse lembrada. Também foi utilizado a ideia do pinguim que é mascote do Linux (a base do sistema operacional). E por fim, a ideia de anjo representando ser algo bom e livre. 
 
 ## 3.4. Apresentação e uso do LOGOTIPO
 ![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-05.png?raw=true)
@@ -72,7 +72,7 @@ Essas são as cores que devem ser seguidas em todos os materiais gráficos do CE
 ![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-08.png?raw=true)
 
 
-Essas são as cores que o logo deve ficar em alguns tipos de fundos em que só é possível a utilização de uma única cor. Obedeces essas sugestões de cores ajuda na visibilidade do logo nos diferentes fundos. 
+Essas são as cores que o logo deve ficar em alguns tipos de fundos em que só é possível a utilização de uma única cor. Obedecer essas sugestões de cores ajuda na visibilidade do logo nos diferentes fundos. 
 
 ## 3.7. Usos **PROIBIDOS**
 ![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-09.png?raw=true)
@@ -91,4 +91,43 @@ Essa parte do manual trata de como **NÃO** utilizar o logo do CEUB OS. As proib
 ![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-11.png?raw=true)
 
 
-Essas são as duas famílias de fontes oficiais do CEUB OS (dT Jakob e Anonymous Pro). A primeira é a que deve ser utilizada em todas as peças publicitárias, e futuramente deve estar incorporada no sistema do CEUB OS. Já a segunda foi separada para ser utilizada no terminal do sistema. Cabe a cada um decidir sabiamente qual peso da fonte utilizar em cada ocasião. O link para baixar as fontes também será brevemente anexado aqui. 
+Essas são as duas famílias de fontes oficiais do CEUB OS (dT Jakob e Anonymous Pro). A primeira é a que deve ser utilizada em todas as peças publicitárias, e futuramente deve estar incorporada no sistema do CEUB OS. Já a segunda foi separada para ser utilizada no terminal do sistema. Cabe a cada um decidir sabiamente qual peso da fonte utilizar em cada ocasião. Para baixar as fontes clique [AQUI](https://drive.google.com/drive/folders/1eg34n0QTWqw9dlkRhTjZp-_d9KtZA1Yt?usp=sharing).      
+
+## 3.9. Redes Sociais
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-12.png?raw=true)
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-13.png?raw=true)     
+
+
+Aqui temos uma sugestão de organização das redes sociais -sendo o Instagram como o exemplificado. Nessa proposta, há 3 tipos de posts:    
+
+1. Fundo roxo: dedicado a um quadro chamado "#NósRespondemos" em que são tiradas dúvidas gerais de TI  e Linux para a comunidade acadêmica e não acadêmica.      
+
+2. Fundo amarelo: dedicado a dissertar sobre o CEUB OS e tirar dúvidas sobre o sistema operacional.     
+
+3. Fundo branco: dedicado a postar imagens no feed. As imagens devem estar dentro do espaço separado pra elas.     
+
+Na segunda imagem há mockups de aplicação na prática de como deve ficar. Foi escolhido para o Instragram uma formatação triangular de posts. As imagens dos primeiros posts já estão criadas - faltando apenas o texto de legendas para serem postadas, caso a sugestão de organização seja aprovada.   
+
+> **OBSERVAÇÃO:** A foto de perfil de todas as redes sociais devem ser apenas o pinguim de versão secundário. A razão disso é o, como já explicado, fortalecimento da identidade visual. Se em cada lugar tiver um ícone diferente, o usuário  poderá ficar confuso sobre qual rede é realmente oficial do CEUB OS.     
+
+## 3.10. Mockups
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-14.png?raw=true)
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-15.png?raw=true)
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-16.png?raw=true)    
+
+
+Essa sessão do MIV apenas apresenta algumas aplicações seguindo as normas expostas no manual. No caso temos como ficaria um pendrive, o logo em um monitor e um copo bucks de café. 
+
+## 3.11. Considerações finais
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-17.png?raw=true)
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-18.png?raw=true)     
+
+
+Aqui temos as observações finais e o agradecimento de leitura. É dito que os restantes elementos serão entregues ainda em outra documentação e reforça que seja seguida a identidade visual do CEUB OS exposta no manual. 
+
+***
+
+
+# Muito Obrigado!   
+
+## Se ainda houver alguma dúvida, clique [AQUI](https://api.whatsapp.com/send?phone=5561992709688&text=Ol%C3%A1%2C%20Leandro!%20Poderia%20me%20ajudar%20com%20o%20MIV%20do%20CEUB%20OS%3F)
