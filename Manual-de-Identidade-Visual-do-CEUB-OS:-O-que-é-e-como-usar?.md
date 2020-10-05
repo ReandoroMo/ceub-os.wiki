@@ -74,3 +74,21 @@ Essas são as cores que devem ser seguidas em todos os materiais gráficos do CE
 
 Essas são as cores que o logo deve ficar em alguns tipos de fundos em que só é possível a utilização de uma única cor. Obedeces essas sugestões de cores ajuda na visibilidade do logo nos diferentes fundos. 
 
+## 3.7. Usos **PROIBIDOS**
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-09.png?raw=true)
+
+
+Essa parte do manual trata de como **NÃO** utilizar o logo do CEUB OS. As proibições são:    
+
+1. Não distorcer o logo, ou seja, a proporção deve ser mantida e não esticada.     
+
+2. Não utilizar outras cores no em canais oficiais (isso vale para o logo, cor de fontes e cor de fundo). É permitida a utilização de outras cores só e somente em casos excepcionais, como no fundo de um papel de parede.      
+
+3. Não utilizar elementos não oficiais para representar o CEUB OS, ou seja, só devem ser utilizadas as versões de logo, cores e fontes aqui apresentados. Não se deve utilizar também outro pinguim icônico como símbolo, apenas o da versão secundária. Só pode ter o uso de outro pinguim se for parte do material gráfico, sendo ele um pinguim real ou uma ilustração complexa, mas **JAMAIS** como mascote do CEUB OS.      
+
+## 3.8. Fontes 
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-10.png?raw=true)
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-11.png?raw=true)
+
+
+Essas são as duas famílias de fontes oficiais do CEUB OS (dT Jakob e Anonymous Pro). A primeira é a que deve ser utilizada em todas as peças publicitárias, e futuramente deve estar incorporada no sistema do CEUB OS. Já a segunda foi separada para ser utilizada no terminal do sistema. Cabe a cada um decidir sabiamente qual peso da fonte utilizar em cada ocasião. O link para baixar as fontes também será brevemente anexado aqui. 
