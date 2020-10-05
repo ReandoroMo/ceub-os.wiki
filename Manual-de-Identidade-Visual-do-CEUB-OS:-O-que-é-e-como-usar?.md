@@ -56,6 +56,21 @@ Essa parte é de extrema importância. Aqui está os elementos que foram levados
 Essas são as duas e **ÚNICAS** versões **OFICIAIS** do logo do CEUB OS. A primeira e preferencial é a que deve ser mais comumente utilizada em todos os materiais gráficos do CEUB OS. A segunda -icônica- só deve ser utilizada quando a primeira for muito grande -como em foto de perfil das redes sociais- ou quando o propósito de uso for apenas colocar um mascote que represente. 
 
 > **OBSERVAÇÃO:** A versão secundária é o pinguim com os braços, ou seja, **NÃO UTILIZAR O PINGUIM SEM BRAÇO QUANDO ESTIVER SOZINHO. O PINGUIM SEM BRAÇO É PARTE APENAS DO LOGO COMPLETO (VERSÃO PREFERENCIAL)**
+
+
 > **OBSERVAÇÃO 2:** O pinguim da versão secundário pode ter os olhos substituídos por outras expressões, desde que sigam os mesmos traços. Quem quiser utilizar outras expressões, será anexado em breve aqui o link dos arquivos com os diferentes olhos. 
 
 ## 3.5. Cores
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-07.png?raw=true)
+
+
+Essas são as cores que devem ser seguidas em todos os materiais gráficos do CEUB OS. Em baixo de cada uma tem os códigos hexagonais, RGB (para telas) e CMYK (para impressão).      
+
+> **OBSERVAÇÃO:** A cor cinza quando for utilizada para a impressão deve seguir o código CMYK apresentado. Apesar de ser um tom levemente diferente, impede que o papel seja manchado por excesso de tinta. 
+
+## 3.6. Aplicação MONOCROMÁTICA
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-08.png?raw=true)
+
+
+Essas são as cores que o logo deve ficar em alguns tipos de fundos em que só é possível a utilização de uma única cor. Obedeces essas sugestões de cores ajuda na visibilidade do logo nos diferentes fundos. 
+
