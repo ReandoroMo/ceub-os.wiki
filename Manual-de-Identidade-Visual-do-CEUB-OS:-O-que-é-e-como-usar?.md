@@ -4,6 +4,37 @@
 ***
 
 
+# Sumário:
+[1. O que é um MIV?](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#1-o-que-%C3%A9-um-miv) 
+
+[2. Por que seguir o MIV?](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#2-por-que-seguir-o-miv)     
+
+[3. Como interpretar o MIV do CEUB OS?](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#3-como-interpretar-o-miv-do-ceub-os)     
+
+> [3.1. Slogan do CEUB OS](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#31-slogan-do-ceub-os)      
+
+> [3.2. O que é o CEUB OS](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#32-o-que-%C3%A9-o-ceub-os)      
+
+> [3.3. Inspirações do LOGOTIPO](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#33-inspira%C3%A7%C3%B5es-do-logotipo)      
+
+> [3.4. Apresentação e uso do LOGOTIPO](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#34-apresenta%C3%A7%C3%A3o-e-uso-do-logotipo)       
+
+> [3.5. Cores](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#35-cores)       
+
+> [3.6. Aplicação MONOCROMÁTICA](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#36-aplica%C3%A7%C3%A3o-monocrom%C3%81tica)        
+
+> [3.7. Usos PROIBIDOS](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#37-usos-proibidos)    
+
+> [3.8. Fontes](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#38-fontes)      
+
+> [3.9. Redes Sociais](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#39-redes-sociais)      
+
+> [3.10. Mockups](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#310-mockups)       
+
+> [3.11. Considerações finais](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#311-considera%C3%A7%C3%B5es-finais)      
+
+[Agradecimento e link para dúvidas](https://github.com/ReandoroMo/ceub-os/wiki/Manual-de-Identidade-Visual-do-CEUB-OS:-O-que-%C3%A9-e-como-usar%3F#muito-obrigado)
+
 # 1. O que é um MIV?   
 Um MIV é um livro de regras que regulamenta o comportamento visual de uma marca, ou seja, apresenta os elementos que compõem a marca e que devem ser estritamente seguidos em todos os canais oficias que a marca aparece. Dentre esses elementos está o logotipo, slogan, o que é a marca, processo de inspiração, cores, fontes, como aplicar e não aplicar, etc.   
 
