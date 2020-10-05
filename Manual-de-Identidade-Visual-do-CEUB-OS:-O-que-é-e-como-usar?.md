@@ -82,7 +82,7 @@ Essa parte do manual trata de como **NÃO** utilizar o logo do CEUB OS. As proib
 
 1. Não distorcer o logo, ou seja, a proporção deve ser mantida e não esticada.     
 
-2. Não utilizar outras cores no em canais oficiais (isso vale para o logo, cor de fontes e cor de fundo). É permitida a utilização de outras cores só e somente em casos excepcionais, como no fundo de um papel de parede.      
+2. Não utilizar outras cores em canais oficiais (isso vale para o logo, cor de fontes e cor de fundo). É permitida a utilização de outras cores só e somente em casos excepcionais, como no fundo de um papel de parede.      
 
 3. Não utilizar elementos não oficiais para representar o CEUB OS, ou seja, só devem ser utilizadas as versões de logo, cores e fontes aqui apresentados. Não se deve utilizar também outro pinguim icônico como símbolo, apenas o da versão secundária. Só pode ter o uso de outro pinguim se for parte do material gráfico, sendo ele um pinguim real ou uma ilustração complexa, mas **JAMAIS** como mascote do CEUB OS.      
 
@@ -108,7 +108,7 @@ Aqui temos uma sugestão de organização das redes sociais -sendo o Instagram c
 
 Na segunda imagem há mockups de aplicação na prática de como deve ficar. Foi escolhido para o Instragram uma formatação triangular de posts. As imagens dos primeiros posts já estão criadas - faltando apenas o texto de legendas para serem postadas, caso a sugestão de organização seja aprovada. Você pode visualizar esses arquivos em alta clicando [AQUI](https://drive.google.com/drive/folders/1bejHjgbSz1wJhR_ElnGdHX__VdGohl5f?usp=sharing)   
 
-> **OBSERVAÇÃO:** A foto de perfil de todas as redes sociais devem ser apenas o pinguim de versão secundário. A razão disso é o, como já explicado, fortalecimento da identidade visual. Se em cada lugar tiver um ícone diferente, o usuário  poderá ficar confuso sobre qual rede é realmente oficial do CEUB OS.     
+> **OBSERVAÇÃO:** A foto de perfil de todas as redes sociais devem ser apenas o pinguim de versão secundária. A razão disso é o, como já explicado, fortalecimento da identidade visual. Se em cada lugar tiver um ícone diferente, o usuário  poderá ficar confuso sobre qual rede é realmente oficial do CEUB OS.     
 
 ## 3.10. Mockups
 ![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-14.png?raw=true)
