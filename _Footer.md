@@ -1,1 +1,1 @@
-Este Wiki foi escrito por Leandro Moreira. Qualquer dúvida pode entrar em contato.
+Este Wiki foi escrito por Leandro Moreira. Todos os direitos reservados. 
