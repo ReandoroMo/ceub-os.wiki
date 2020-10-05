@@ -25,8 +25,37 @@ Perceba que não há a necessidade do logo para saber que se refere a uma lata d
 
 
 # 3. Como interpretar o MIV do CEUB OS?
+> Descubra abaixo para que serve cada página do MIV do CEUB OS. Lembrando que você pode baixá-lo pelo seguinte link: 
+
+
 ![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-01.png?raw=true)
 
 ## 3.1. Slogan do CEUB OS
 ![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-02.png?raw=true)
-Na primeira página do MIV é apresentado o slogan do projeto: "Nos ensinem a ter liberdade novamente.". O CEUB OS é um convite de libertação dos sistemas limitados que desde cedo fomos ensinados a usar. Através do projeto, os alunos se permitiram abrir a mente e conhecer algo novo e isso muda tudo. 
+
+
+Na primeira página do MIV é apresentado o slogan do projeto: "Nos ensinem a ter liberdade novamente.". O CEUB OS é um convite de libertação dos sistemas limitados que desde cedo fomos ensinados a usar. Através do projeto, os alunos se permitiram abrir a mente e conhecer algo novo e isso muda tudo.   
+
+## 3.2. O que é o CEUB OS
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-03.png?raw=true)
+
+
+Temos aqui na segunda página uma breve explicação de o que é a marca e o que ela representa.
+
+## 3.3. Inspirações do LOGOTIPO
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-04.png?raw=true)
+
+
+Essa parte é de extrema importância. Aqui está os elementos que foram levados em consideração para a criação do logo. No caso do CEUB OS foi pego elementos do logo oficial do UniCEUB para que a universidade mãe do projeto fosse lembrada. Também foi utilizado a ideia do pinguim que é mascote do Linux (a base do sistema operacional). E por fim, a ideia de anjo representando ser algo bom e livre. 
+
+## 3.4. Apresentação e uso do LOGOTIPO
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-05.png?raw=true)
+![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-06.png?raw=true)
+
+
+Essas são as duas e **ÚNICAS** versões **OFICIAIS** do logo do CEUB OS. A primeira e preferencial é a que deve ser mais comumente utilizada em todos os materiais gráficos do CEUB OS. A segunda -icônica- só deve ser utilizada quando a primeira for muito grande -como em foto de perfil das redes sociais- ou quando o propósito de uso for apenas colocar um mascote que represente. 
+
+> **OBSERVAÇÃO:** A versão secundária é o pinguim com os braços, ou seja, **NÃO UTILIZAR O PINGUIM SEM BRAÇO QUANDO ESTIVER SOZINHO. O PINGUIM SEM BRAÇO É PARTE APENAS DO LOGO COMPLETO (VERSÃO PREFERENCIAL)**
+> **OBSERVAÇÃO 2:** O pinguim da versão secundário pode ter os olhos substituídos por outras expressões, desde que sigam os mesmos traços. Quem quiser utilizar outras expressões, será anexado em breve aqui o link dos arquivos com os diferentes olhos. 
+
+## 3.5. Cores
