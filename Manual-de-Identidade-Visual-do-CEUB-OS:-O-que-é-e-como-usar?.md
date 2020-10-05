@@ -25,7 +25,7 @@ Perceba que não há a necessidade do logo para saber que se refere a uma lata d
 
 
 # 3. Como interpretar o MIV do CEUB OS?
-> Descubra abaixo para que serve cada página do MIV do CEUB OS. Lembrando que você pode baixá-lo pelo seguinte link: 
+> Descubra abaixo para que serve cada página do MIV do CEUB OS. Lembrando que você pode baixá-lo clicando [AQUI](http://bit.ly/MIV_CEUBOS) 
 
 
 ![](https://github.com/ReandoroMo/sistemas-operacionais/blob/master/MIV%20-%20Ceub%20OS-01.png?raw=true)
